@@ -17,7 +17,7 @@ const Note STRINGS[6] = {
 };
 
 void setup() {
-    Serial.begin(115200);
+    Serial.begin(9600);
 
     ADCSRA = (ADCSRA & 0xF8) | 0x04;
 
